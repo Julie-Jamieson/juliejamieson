@@ -1,57 +1,67 @@
 # Julie Jamieson
 
-Founder of Misfit Genius.
+**Founder of Misfit Genius Inc. | Independent Research | Systems Innovation | Technology Governance | Environmental Stewardship**
 
-Exploring stewardship systems, ethical AI frameworks, conceptual infrastructure, systems design, and emerging technologies.
+My work explores the relationship between technology, governance, economics, infrastructure and the environment.
 
-## Current Focus
+I am particularly interested in how emerging technologies and economic systems can be developed responsibly, with consideration for their long-term environmental, economic and societal consequences.
 
-- Stewardship-backed systems
-- Ethical AI frameworks
-- Ecological infrastructure concepts
-- Human-centered design
-- Experimental economic models
-- Thought experiments and conceptual research
-- Creative IP development
+## Areas of Research and Development
+
+- Systems thinking and innovation
+- Emerging technologies and governance
+- Environmental and intergenerational stewardship
+- Ecologically integrated infrastructure
+- Artificial intelligence and ethics
+- Alternative economic systems
+- International space governance
+- Community resilience
+- Conceptual research and intellectual property development
 
 ## Featured Projects
 
 ### CANOVA.SYS™
 
-A stewardship-backed system exploring how environmental restoration and measurable acts of care can create measurable value within communities.
+A stewardship-backed economic system exploring how verified environmental actions can generate measurable value that circulates within communities.
 
 ### CG-AI™
 
-A conceptual framework exploring how intelligent systems might be guided through stewardship, continuity, dignity, and regenerative principles.
+A conceptual framework exploring how intelligent systems might be guided through stewardship, continuity, dignity and regenerative principles.
 
-### TEEHC™ Nodes
+### TEEHC™
 
-Exploratory concepts for ecologically integrated compute infrastructure focused on efficiency, heat reuse, environmental integration, and long-term resilience.
+**The Ecological Equivalent of Hyperscale Computing.**
 
-### Thought Experiments
+A distributed ecological infrastructure concept examining how advanced computing, energy efficiency, heat recovery, water conservation and environmental restoration can be integrated.
 
-Structured explorations examining infrastructure, media systems, AI ethics, resilience, stewardship, and emerging societal challenges.
+### Land Legacy Canada
 
-## About
+An emerging, politically independent, intergenerational stewardship initiative focused on citizen science, environmental action, education and measurable ecological outcomes.
 
-My work sits between technology, systems thinking, design, stewardship, and speculative infrastructure.
+### The Outer Space Treaty at 60
 
-Some repositories contain active concepts.
-Others serve as research archives, white papers, or exploratory frameworks.
+Independent research examining the strengths, limitations and contemporary relevance of the 1967 Outer Space Treaty.
 
-This GitHub is being developed as a public archive of ongoing work, experiments, and long-horizon ideas.
+The study explores satellite proliferation, orbital environmental sustainability, atmospheric pollution, dark and quiet skies, emerging orbital technologies, international accountability and equitable access to outer space.
 
-The focus is clarity, structure, and long-horizon thinking across interconnected systems.
+Its objective is to identify opportunities to strengthen international space governance while preserving the treaty's foundational principles and protecting the interests of all participating nations.
 
-## Repositories
+### Thought Experiments and Conceptual Research
 
-- Misfit Genius
-- CANOVA.SYS™
-- CG-AI™
-- TEEHC™
-- Thought Experiments
-- Creative Archive
+Explorations of emerging technologies, infrastructure, economic systems, governance and societal challenges.
+
+## About This Repository
+
+This GitHub serves as a public record of my research, working papers, conceptual frameworks and ongoing project development.
+
+Projects are at various stages of development. Research findings, frameworks and recommendations may evolve as new evidence, technologies and perspectives emerge.
+
+I welcome constructive discussion, interdisciplinary collaboration and the exchange of knowledge.
 
 ## Website
 
-https://misfitgenius.ca
+[Misfit Genius Inc.](https://misfitgenius.ca)
+
+---
+
+**Think Differently. Build Responsibly.**
